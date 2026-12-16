@@ -10,6 +10,3 @@ crash.*.log
 # Sensitive files
 *.tfvars
 *.tfvars.json
-
-# Other
-.env
